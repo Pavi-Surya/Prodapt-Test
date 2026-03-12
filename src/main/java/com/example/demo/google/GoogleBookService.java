@@ -8,7 +8,7 @@ import org.springframework.web.client.RestClient;
 public class GoogleBookService {
     private final RestClient restClient;
 
-    public GoogleBookService(@Value("${google.books.base-url:https://www.googleapis.com/books/v1}") String baseUrl) {
+    public GoogleBookService(@Value("${google.books.base-url}") String baseUrl) {
         this.restClient = RestClient.builder().baseUrl(baseUrl).build();
     }
 
